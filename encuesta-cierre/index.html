@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>¿Cómo viviste el Torneo I&amp;E 2026?</title>
+<style>
+  :root{--osc:#243447;--acero:#3E5C76;--suave:#7E9CB8;--palido:#DDE6ED;--papel:#F4F7F9;--borde:#C9D5DE;--bronce:#A8865A;--txt:#1f2a36;--alerta:#b3261e}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--papel);font-family:Calibri,"Segoe UI",Arial,sans-serif;color:var(--txt);font-size:16px;line-height:1.45}
+  .wrap{max-width:640px;margin:0 auto;padding:0 16px 48px}
+  header{background:var(--osc);color:#fff;padding:28px 20px 24px;border-radius:0 0 14px 14px;margin:0 -16px 20px}
+  .ante{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#d9c3a3;margin:0 0 8px}
+  h1{font-family:Cambria,Georgia,serif;font-size:25px;line-height:1.2;margin:0 0 12px;font-weight:700}
+  header p{margin:0;color:#dfe8ef;font-size:15px}
+  .card{background:#fff;border:1px solid var(--borde);border-radius:12px;padding:18px 16px;margin:0 0 14px}
+  .q{font-weight:700;margin:0 0 4px;font-size:16px}
+  .hint{color:var(--acero);font-size:13px;margin:0 0 10px}
+  .ops{display:flex;flex-direction:column;gap:8px;margin-top:10px}
+  .op{display:flex;align-items:center;gap:10px;border:1px solid var(--borde);border-radius:10px;padding:11px 12px;cursor:pointer;background:#fff;transition:background .12s,border-color .12s}
+  .op:hover{border-color:var(--suave)}
+  .op input{width:18px;height:18px;margin:0;accent-color:var(--acero);flex:none}
+  .op.sel{background:var(--palido);border-color:var(--acero)}
+  select{width:100%;padding:12px;border:1px solid var(--borde);border-radius:10px;font-size:16px;background:#fff;color:var(--txt);margin-top:10px}
+  textarea{width:100%;min-height:110px;padding:12px;border:1px solid var(--borde);border-radius:10px;font:inherit;margin-top:10px;resize:vertical}
+  .falta{border-color:var(--alerta)!important}
+  .falta>.q{color:var(--alerta)}
+  .num{display:inline-block;min-width:26px;height:26px;line-height:26px;text-align:center;border-radius:7px;background:var(--acero);color:#fff;font-size:13px;margin-right:8px;font-weight:700}
+  .oculto{display:none!important}
+  .taller{border:1px solid var(--borde);border-radius:10px;padding:12px;margin-top:10px}
+  .taller.falta{background:#fdf3f2}
+  .tn{font-weight:700;font-size:15px;margin:0}
+  .tr{color:var(--acero);font-size:13px;margin:0 0 8px}
+  .chips{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+  .chip{position:relative;display:flex;align-items:center;justify-content:center;text-align:center;border:1px solid var(--borde);border-radius:9px;padding:9px 6px;cursor:pointer;font-size:15px;background:#fff;user-select:none}
+  .chip input{position:absolute;opacity:0;pointer-events:none}
+  .chip.sel{background:var(--palido);border-color:var(--acero);font-weight:700}
+  .notas{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;margin-top:6px}
+  .notas .chip{padding:9px 0}
+  .nlab{display:flex;justify-content:space-between;color:var(--acero);font-size:12px;margin:10px 0 0}
+  button{width:100%;padding:15px;border:0;border-radius:10px;background:var(--osc);color:#fff;font-size:17px;font-weight:700;cursor:pointer;margin-top:6px}
+  button:disabled{opacity:.6;cursor:default}
+  .err{color:var(--alerta);font-size:14px;margin:10px 0 0;text-align:center}
+  .fin{text-align:center;padding:40px 20px}
+  .fin .ico{font-size:44px;margin-bottom:8px}
+  .fin h2{font-family:Cambria,Georgia,serif;font-size:24px;margin:0 0 8px;color:var(--osc)}
+  .fin p{margin:0;color:var(--acero)}
+  .marca{text-align:center;color:var(--suave);font-size:12px;margin-top:22px}
+  .prueba{background:#fff4e0;border:1px solid #e9c48a;color:#7a5418;border-radius:10px;padding:10px 12px;font-size:14px;margin:0 0 14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <p class="ante">Torneo I&amp;E 2026</p>
+    <h1>¿Cómo viviste el Torneo I&amp;E 2026?</h1>
+    <p id="intro">En Duoc UC queremos seguir fortaleciendo el Torneo I&amp;E y la forma en que acompañamos a cada equipo. Tu opinión franca nos ayuda a que la próxima edición sea aún mejor para estudiantes como tú. Te tomará menos de 2 minutos y es 100% anónima.</p>
+  </header>
+
+  <div id="app"></div>
+  <p class="marca">Duoc UC · Escuela de Administración y Negocios</p>
+</div>
+
+<script>
+var API = 'https://script.google.com/macros/s/AKfycbxjr9iQe022rsuG7nD5-znqks3qpreDZV_RVN2OR2ejdEeEiX9HiXawZ_3QZd3rNeiJ/exec';
+var OPC = {"sede":["Antonio Varas","Maipú","Plaza Norte","Plaza Vespucio","Puente Alto","Puerto Montt","San Bernardo","San Carlos de Apoquindo","Villarrica","Viña del Mar"],"canal":["Correo del Torneo I&E","Docente en clases","Tutoría de sede","Redes sociales de Duoc UC","Un compañero o compañera","Otro medio"],"p1":["Muy clara","Clara","Medianamente clara","Poco clara","Nada clara"],"intencion":["Para competir en el torneo","Para acceder a los talleres","Para ambas cosas"],"talleres":[{"n":"Taller 1: Quién es tu cliente y dónde está","r":"Alejandro Ovalle"},{"n":"Taller 2: La Conversación de la Venta","r":"Marco Soto"},{"n":"Taller 3: Precio, margen y negociación","r":"Manuel Galaz"},{"n":"Taller 4: Pitch","r":"Ariel Matus"}],"modo":["En vivo","En grabación","En vivo y en grabación","Aún no lo he visto"],"nota":["1","2","3","4","5","6","7"],"tnv":["El horario de las sesiones en vivo","No sabía que quedaban grabados","Falta de tiempo","Los temas no eran lo que buscaba","Otro motivo"],"etapa":["No participé en el Desafío","Participé en una parte del Desafío","Completé el Desafío","Participé en la Final Nacional"],"p2":["Muy bueno","Bueno","Regular","Malo","Muy malo"],"p3":["Aportó muchísimo","Aportó bastante","Aportó medianamente","Aportó poco","No aportó"],"p4":["Excelente","Muy buena","Buena","Aceptable","Insuficiente"],"p5":["Sí, totalmente","Sí, probablemente","No lo tengo claro","Probablemente no","No, para nada"],"p6":["Seguir vendiendo","Seguir desarrollando el proyecto","Hacer una pausa","Todavía no lo sé"],"p7":["Convocatoria y difusión","Talleres","Acompañamiento de tu tutoría","Hitos y entregas","Preselección en sede","Final Nacional","Ninguna, todas funcionaron bien"],"b1":["Carga académica","Trabajo o responsabilidades familiares","Los horarios","Falta de claridad sobre los pasos a seguir","Necesitaba más acompañamiento","Mi proyecto cambió de rumbo","Otro motivo"],"b3":["Sí","Tal vez","No"],"c4":["Falta de tiempo por clases o trabajo","Aún no tenía una idea o un emprendimiento","Preferí prepararme más antes de competir","Me interesaba más aprender que competir","Falta de claridad sobre cómo empezar","Otro motivo"],"c5":["Sí","Tal vez","No"]};
+var TOKEN = (new URLSearchParams(location.search).get('t') || '').trim().toUpperCase();
+var BOOT = { token: TOKEN, modo: TOKEN ? 'encuesta' : 'invalido', opc: OPC };
+var O = BOOT.opc;
+var R = { t: [{}, {}, {}, {}] };
+
+var PREG = {
+  sede:  {t:'¿En qué sede estudias?', tipo:'select'},
+  canal: {t:'¿Cómo te enteraste del Torneo I&E?', h:'Puedes marcar más de una opción.', multi:99},
+  p1: {t:'¿Qué tan clara te pareció la información de la convocatoria del Torneo I&E?'},
+  intencion: {t:'¿Para qué te inscribiste?'},
+  tnv: {t:'¿Qué influyó en que aún no veas los talleres?', h:'Marca hasta dos opciones.', multi:2},
+  etapa: {t:'¿Cómo fue tu participación en el Desafío?'},
+  p2: {t:'¿Cómo evalúas el acompañamiento de tu tutoría de sede?'},
+  p3: {t:'¿Cuánto aportó tu participación en el Torneo I&E al desarrollo de tu emprendimiento o idea de negocio?'},
+  p4: {t:'En general, ¿cómo evalúas tu experiencia completa en el Torneo I&E 2026?'},
+  p5: {t:'¿Recomendarías a otros estudiantes participar en el Torneo I&E?'},
+  p6: {t:'Ahora que terminó el torneo, ¿qué harás con tu emprendimiento o idea de negocio?'},
+  p7: {t:'¿Qué etapa del torneo deberíamos fortalecer primero para la próxima edición?'},
+  b1: {t:'¿Qué influyó en que no siguieras hasta el final del Desafío?', h:'Marca hasta dos opciones.', multi:2},
+  b3: {t:'¿Te gustaría participar en una próxima edición?'},
+  c4: {t:'¿Qué influyó en tu decisión de no competir esta vez?', h:'Marca hasta dos opciones.', multi:2},
+  c5: {t:'¿Te gustaría competir en una próxima edición?'},
+  comentario: {t:'¿Quieres contarnos algo más?', h:'Comentarios, sugerencias o cualquier idea que quieras aportar. Es opcional.', tipo:'texto'}
+};
+var RUTAS = { A: ['p2','p3','p4','p5','p6','p7'], B: ['b1','b3'], C: ['c4','c5'] };
+
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+
+function bloque(id){
+  var p = PREG[id], h = '<div class="card" id="c_'+id+'"><p class="q">'+(id!=='comentario'?'<span class="num"></span>':'')+'<span id="qt_'+id+'">'+esc(p.t)+'</span></p>';
+  if (p.h) h += '<p class="hint">'+esc(p.h)+'</p>';
+  if (p.tipo === 'select') {
+    h += '<select id="f_'+id+'" onchange="setVal(\''+id+'\',this.value)"><option value="">Selecciona tu sede</option>';
+    O[id].forEach(function(o){ h += '<option>'+esc(o)+'</option>'; });
+    h += '</select>';
+  } else if (p.tipo === 'texto') {
+    h += '<textarea id="f_'+id+'" maxlength="1500" oninput="R.comentario=this.value"></textarea>';
+  } else {
+    h += '<div class="ops">';
+    O[id].forEach(function(o, i){
+      var tipo = p.multi ? 'checkbox' : 'radio';
+      h += '<label class="op"><input type="'+tipo+'" name="'+id+'" value="'+esc(o)+'" onchange="marcar(\''+id+'\',this)"> <span>'+esc(o)+'</span></label>';
+    });
+    h += '</div>';
+  }
+  return h + '</div>';
+}
+
+function bloqueTalleres(){
+  var h = '<div class="card" id="c_talleres"><p class="q"><span class="num"></span>¿Has visto los talleres?</p>' +
+          '<p class="hint">Para cada taller, marca si lo viste y cómo. Si lo viste, ponle una nota de 1 a 7.</p>';
+  O.talleres.forEach(function(t, i){
+    h += '<div class="taller" id="tl_'+i+'"><p class="tn">'+esc(t.n)+'</p><p class="tr">'+esc(t.r)+'</p><div class="chips">';
+    O.modo.forEach(function(m){
+      h += '<label class="chip"><input type="radio" name="tm'+i+'" value="'+esc(m)+'" onchange="marcarT('+i+',\'m\',this)">'+esc(m)+'</label>';
+    });
+    h += '</div><div id="tnota_'+i+'" class="oculto"><p class="nlab"><span>¿Qué nota le pones a este taller?</span><span>1 Muy malo · 7 Excelente</span></p><div class="notas">';
+    O.nota.forEach(function(n){
+      h += '<label class="chip"><input type="radio" name="tn'+i+'" value="'+n+'" onchange="marcarT('+i+',\'n\',this)">'+n+'</label>';
+    });
+    h += '</div></div></div>';
+  });
+  return h + '</div>';
+}
+
+function render(){
+  var app = document.getElementById('app');
+  if (BOOT.modo === 'ya') return fin('🙌','Ya registramos tu respuesta','¡Gracias por ser parte del Torneo I&E 2026!');
+  if (BOOT.modo === 'invalido') return fin('🔗','Este enlace no está vigente','Ábrelo desde el correo que recibiste sobre la encuesta del Torneo I&E 2026.');
+  var h = BOOT.modo === 'prueba' ? '<div class="prueba">Vista de prueba: puedes recorrer la encuesta, pero nada se guarda.</div>' : '';
+  h += bloque('sede') + bloque('canal') + bloque('p1') + bloque('intencion') + bloqueTalleres() + bloque('tnv') + bloque('etapa');
+  ['A','B','C'].forEach(function(r){
+    h += '<div id="ruta'+r+'" class="oculto">' + RUTAS[r].map(function(id){ return bloque(id); }).join('') + '</div>';
+  });
+  h += '<div id="cierre" class="oculto">' + bloque('comentario') +
+       '<button id="btn" onclick="enviar()">Enviar mis respuestas</button><p class="err" id="err"></p></div>';
+  app.innerHTML = h;
+  document.getElementById('c_tnv').classList.add('oculto');
+  renumerar();
+}
+
+function renumerar(){
+  var n = 0;
+  [].slice.call(document.querySelectorAll('#app .card .num')).forEach(function(s){
+    if (s.offsetParent !== null) s.textContent = ++n;
+  });
+}
+
+function setVal(id, v){ R[id] = v; limpiar(id); }
+
+function pintar(name){
+  [].slice.call(document.querySelectorAll('input[name="'+name+'"]')).forEach(function(x){
+    x.parentNode.classList.toggle('sel', x.checked);
+  });
+}
+
+function marcar(id, el){
+  var p = PREG[id];
+  if (p.multi) {
+    var sel = [].slice.call(document.querySelectorAll('input[name="'+id+'"]:checked'));
+    if (sel.length > p.multi) { el.checked = false; sel = sel.filter(function(x){return x!==el;}); }
+    R[id] = sel.map(function(x){return x.value;});
+  } else {
+    R[id] = el.value;
+  }
+  pintar(id);
+  limpiar(id);
+  if (id === 'etapa' || id === 'intencion') cambiarRuta();
+}
+
+function marcarT(i, k, el){
+  R.t[i][k] = el.value;
+  pintar((k === 'm' ? 'tm' : 'tn') + i);
+  if (k === 'm') {
+    var vio = el.value !== O.modo[3];
+    document.getElementById('tnota_'+i).classList.toggle('oculto', !vio);
+    if (!vio) { delete R.t[i].n; [].slice.call(document.querySelectorAll('input[name="tn'+i+'"]')).forEach(function(x){ x.checked = false; }); pintar('tn'+i); }
+    var falta = algunoNoVisto();
+    document.getElementById('c_tnv').classList.toggle('oculto', !falta);
+    document.getElementById('qt_tnv').textContent = ningunoVisto() ?
+      '¿Qué influyó en que aún no veas los talleres?' : '¿Qué influyó en que aún no veas algunos de los talleres?';
+    if (!falta && R.tnv) { delete R.tnv; [].slice.call(document.querySelectorAll('input[name="tnv"]')).forEach(function(x){ x.checked = false; }); pintar('tnv'); }
+  }
+  document.getElementById('tl_'+i).classList.remove('falta');
+  if (tallerCompleto()) limpiar('talleres');
+  renumerar();
+}
+
+function ningunoVisto(){ return R.t.every(function(x){ return x.m === O.modo[3]; }); }
+function algunoNoVisto(){ return R.t.some(function(x){ return x.m === O.modo[3]; }); }
+function tallerOk(i){ var x = R.t[i]; return !!x.m && (x.m === O.modo[3] || !!x.n); }
+function tallerCompleto(){ return [0,1,2,3].every(tallerOk); }
+function soloTalleres(){ return R.intencion === O.intencion[1]; }
+
+function rutaActual(){
+  var ie = O.etapa.indexOf(R.etapa);
+  if (ie < 0) return null;
+  return ie >= 2 ? 'A' : (ie === 1 ? 'B' : 'C');
+}
+
+function preguntasRuta(r){
+  return RUTAS[r].filter(function(id){ return !(id === 'c4' && soloTalleres()); });
+}
+
+function cambiarRuta(){
+  var r = rutaActual();
+  ['A','B','C'].forEach(function(x){ document.getElementById('ruta'+x).classList.toggle('oculto', r !== x); });
+  document.getElementById('c_c4').classList.toggle('oculto', soloTalleres());
+  document.getElementById('cierre').classList.toggle('oculto', !r);
+  renumerar();
+}
+
+function limpiar(id){ var c = document.getElementById('c_'+id); if (c) c.classList.remove('falta'); }
+
+function enviar(){
+  var r = rutaActual();
+  var req = ['sede','canal','p1','intencion','talleres'];
+  if (algunoNoVisto()) req.push('tnv');
+  req.push('etapa');
+  if (r) req = req.concat(preguntasRuta(r));
+  var malT = [0,1,2,3].filter(function(i){ return !tallerOk(i); });
+  malT.forEach(function(i){ document.getElementById('tl_'+i).classList.add('falta'); });
+  var faltan = req.filter(function(id){
+    if (id === 'talleres') return malT.length > 0;
+    var v = R[id]; return !v || (Array.isArray(v) && !v.length);
+  });
+  faltan.forEach(function(id){ document.getElementById('c_'+id).classList.add('falta'); });
+  var err = document.getElementById('err');
+  if (faltan.length) {
+    err.textContent = 'Te falta responder ' + (faltan.length === 1 ? 'una pregunta' : faltan.length + ' preguntas') + ', marcadas en rojo.';
+    document.getElementById('c_'+faltan[0]).scrollIntoView({behavior:'smooth', block:'center'});
+    return;
+  }
+  err.textContent = '';
+  var datos = {sede:R.sede, canal:R.canal, p1:R.p1, intencion:R.intencion, t:R.t, tnv:R.tnv || [], etapa:R.etapa, comentario:R.comentario || ''};
+  preguntasRuta(r).forEach(function(id){ datos[id] = R[id]; });
+
+  if (BOOT.modo === 'prueba') return fin('🧪','Vista de prueba completa','En la encuesta real, aquí aparece el agradecimiento. Nada se guardó.');
+
+  var btn = document.getElementById('btn');
+  btn.disabled = true; btn.textContent = 'Enviando...';
+  var fallo = function(){
+    btn.disabled = false; btn.textContent = 'Enviar mis respuestas';
+    err.textContent = 'No pudimos guardar tus respuestas. Revisa tu conexión e inténtalo de nuevo.';
+  };
+  fetch(API, { method: 'POST', body: JSON.stringify({ t: BOOT.token, d: datos }), credentials: 'omit', redirect: 'follow' })
+    .then(function(r){ return r.json(); })
+    .then(function(res){
+      if (res && res.ok) return fin('🙌','¡Gracias por ser parte del Torneo I&E 2026!','Tu opinión ya quedó registrada.');
+      btn.disabled = false; btn.textContent = 'Enviar mis respuestas';
+      err.textContent = (res && res.msg) || 'No pudimos guardar tus respuestas. Inténtalo de nuevo.';
+    })
+    .catch(fallo);
+}
+
+function fin(ico, titulo, texto){
+  document.getElementById('intro').style.display = 'none';
+  document.getElementById('app').innerHTML = '<div class="card fin"><div class="ico">'+ico+'</div><h2>'+esc(titulo)+'</h2><p>'+esc(texto)+'</p></div>';
+  window.scrollTo(0,0);
+}
+
+render();
+
+// Revisa en segundo plano si el enlace sigue vigente; la encuesta se muestra de inmediato.
+if (BOOT.modo === 'encuesta') {
+  fetch(API + '?api=estado&t=' + encodeURIComponent(TOKEN), { credentials: 'omit', redirect: 'follow' })
+    .then(function(r){ return r.json(); })
+    .then(function(res){
+      if (res && res.modo === 'ya') fin('🙌','Ya registramos tu respuesta','¡Gracias por ser parte del Torneo I&E 2026!');
+      else if (res && res.modo === 'invalido') fin('🔗','Este enlace no está vigente','Ábrelo desde el correo que recibiste sobre la encuesta del Torneo I&E 2026.');
+    })
+    .catch(function(){});
+}
+</script>
+</body>
+</html>
